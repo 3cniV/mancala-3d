@@ -8,10 +8,14 @@ Browser:   pygbag .  (see README)
 import asyncio
 import sys
 
-from mancala.app import App
+# The browser build (pygbag) only loads pygame if main.py itself imports it.
+import pygame  # noqa: F401
 
 
 async def main():
+    # Imported here, not at the top, so the browser build loads pygame fully first.
+    from mancala.app import App
+
     args = sys.argv[1:] if sys.platform != "emscripten" else []
     benchmark = 0
     if "--benchmark" in args:
