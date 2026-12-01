@@ -8,4 +8,4 @@ version: 1.0.0
 date-released: 2026-12-01
 license: MIT
 repository-code: "https://github.com/3cniV/mancala-3d"
-# After the Zenodo release, add:  doi: 10.5281/zenodo.XXXXXXX
+# After the Zenodo release, add:  doi: 10.5281/zenodo.24722681
