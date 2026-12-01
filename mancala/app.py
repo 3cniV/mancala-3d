@@ -9,16 +9,14 @@ from __future__ import annotations
 
 import asyncio
 import sys
+import time
 
-# The browser build (pygbag) only loads pygame if main.py itself imports it.
-import pygame  # noqa: F401
+import pygame
 
-from mancala.app import App
-
-from .agents import DIFFICULTY, AlphaBetaAgent
-from .assets import BIN_POSITIONS, SCREEN_SIZE, Assets
-from .engine import Mancala, PLAYER_0, PLAYER_1
-from .game_logger import GameLogger
+from mancala.agents import DIFFICULTY, AlphaBetaAgent
+from mancala.assets import BIN_POSITIONS, SCREEN_SIZE, Assets
+from mancala.engine import Mancala, PLAYER_0, PLAYER_1
+from mancala.game_logger import GameLogger
 
 WEB = sys.platform == "emscripten"
 if not WEB:

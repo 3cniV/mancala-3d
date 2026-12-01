@@ -14,6 +14,11 @@ import pygame  # noqa: F401
 
 async def main():
     # Imported here, not at the top, so the browser build loads pygame fully first.
+    # One module at a time, so a browser import problem names the exact module.
+    import mancala.engine  # noqa: F401
+    import mancala.agents  # noqa: F401
+    import mancala.assets  # noqa: F401
+    import mancala.game_logger  # noqa: F401
     from mancala.app import App
 
     args = sys.argv[1:] if sys.platform != "emscripten" else []

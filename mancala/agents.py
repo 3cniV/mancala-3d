@@ -22,7 +22,7 @@ import random
 import time
 from typing import Dict, Optional, Tuple
 
-from .engine import Mancala
+from mancala.engine import Mancala
 
 WIN_SCORE = 1000  # terminal positions are scored as WIN_SCORE + final margin
 
