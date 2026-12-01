@@ -9,9 +9,11 @@ from __future__ import annotations
 
 import asyncio
 import sys
-import time
 
-import pygame
+# The browser build (pygbag) only loads pygame if main.py itself imports it.
+import pygame  # noqa: F401
+
+from mancala.app import App
 
 from .agents import DIFFICULTY, AlphaBetaAgent
 from .assets import BIN_POSITIONS, SCREEN_SIZE, Assets
