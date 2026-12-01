@@ -1,0 +1,4 @@
+-r requirements.txt
+pytest>=7
+matplotlib>=3.7
+pygbag>=0.9        # only needed to build the browser version

@@ -1,0 +1,2 @@
+pygame-ce>=2.4
+psutil>=5.9        # optional: memory readings in the game logs on Windows/macOS
